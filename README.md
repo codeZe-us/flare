@@ -19,16 +19,6 @@ Flare is a mobile app where agents monitor flights, crypto, stocks, news, produc
 
 ---
 
-### Demo and Links
-
-- **Live Backend**: [https://flare-f9yk.onrender.com](https://flare-f9yk.onrender.com)
-- **Live on**: Stellar Testnet with real USDC micropayments
-
-### Screenshots
-| Home Dashboard | Finding Detail | Live Payment Stream | Morning Briefing |
-| :------------: | :------------: | :-----------------: | :--------------: |
-| <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/home.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/findingDetails.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/liveAgentStream.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/digets.jpg?raw=true" width="200"/> |
-
 <details>
 <summary>View more screenshots</summary>
 
