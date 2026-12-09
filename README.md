@@ -17,24 +17,6 @@ Flare is a mobile app where agents monitor flights, crypto, stocks, news, produc
 | **Agent-to-agent collaboration**, agents hire other agents to cross-verify  | Flight agent hires News agent to check travel advisories                                                                                                                                                                                                   |
 | **50% fewer on-chain transactions** with MPP                                | 3 on-chain txs instead of 6 for the same work                                                                                                                                                                                                              |
 
----
-
-<details>
-<summary>View more screenshots</summary>
-
-| Wallet and Savings | Watcher Creation | Confidence Score | Stellar Proof |
-| :----------------: | :--------------: | :--------------: | :-----------: |
-| <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/wallet.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/addWatcher.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/flareEfficency.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/transactionReciept.jpg?raw=true" width="200"/> |
-
-| Watchers | ROI Performance | Latest Activity | Push Notification |
-| :------: | :-------------: | :-------------: | :---------------: |
-| <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/AgentsScreen.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/ROI.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/SignalScreen.jpg?raw=true" width="200"/> | <img src="https://github.com/Boxkit-Labs/flare/blob/main/screenshots/mobile/pushNotification.jpg?raw=true" width="200"/> |
-
-📁 [View all screenshots](https://github.com/Boxkit-Labs/flare/tree/main/screenshots/mobile)
-
-</details>
-
-
 <details>
 <summary>View backend screenshots</summary>
  [View all screenshots](https://github.com/Boxkit-Labs/flare/tree/main/screenshots/backend)
